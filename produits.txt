@@ -1,0 +1,3 @@
+Clavier : 150
+Sourie : 80
+Ecran : 600
